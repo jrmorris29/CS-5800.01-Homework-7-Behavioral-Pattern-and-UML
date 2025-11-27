@@ -1,0 +1,73 @@
+@startuml
+
+object readDocumentVerify as "readDocumentVerify:Document"
+object factory2 as "factory2:CharacterPropertiesFactory"
+object cpArial16_2 as "cpArial16:CharacterProperties\nfont=Arial\ncolor=Black\nsize=16"
+object cpArial14_2 as "cpArial14:CharacterProperties\nfont=Arial\ncolor=Black\nsize=14"
+object cpVerdanaBlue18_2 as "cpVerdanaBlue18:CharacterProperties\nfont=Verdana\ncolor=Blue\nsize=18"
+object cpVerdanaRed12_2 as "cpVerdanaRed12:CharacterProperties\nfont=Verdana\ncolor=Red\nsize=12"
+object cpCalibriBlue99 as "cpCalibriBlue99:CharacterProperties\nfont=Calibri\ncolor=Blue\nsize=99"
+
+object d0 as "d0:Character\ncharacter='H'"
+object d1 as "d1:Character\ncharacter='e'"
+object d2 as "d2:Character\ncharacter='l'"
+object d3 as "d3:Character\ncharacter='l'"
+object d4 as "d4:Character\ncharacter='o'"
+object d5 as "d5:Character\ncharacter='W'"
+object d6 as "d6:Character\ncharacter='o'"
+object d7 as "d7:Character\ncharacter='r'"
+object d8 as "d8:Character\ncharacter='l'"
+object d9 as "d9:Character\ncharacter='d'"
+object d10 as "d10:Character\ncharacter='C'"
+object d11 as "d11:Character\ncharacter='S'"
+object d12 as "d12:Character\ncharacter='5'"
+object d13 as "d13:Character\ncharacter='8'"
+object d14 as "d14:Character\ncharacter='0'"
+object d15 as "d15:Character\ncharacter='0'"
+
+readDocumentVerify *-- d0
+readDocumentVerify *-- d1
+readDocumentVerify *-- d2
+readDocumentVerify *-- d3
+readDocumentVerify *-- d4
+readDocumentVerify *-- d5
+readDocumentVerify *-- d6
+readDocumentVerify *-- d7
+readDocumentVerify *-- d8
+readDocumentVerify *-- d9
+readDocumentVerify *-- d10
+readDocumentVerify *-- d11
+readDocumentVerify *-- d12
+readDocumentVerify *-- d13
+readDocumentVerify *-- d14
+readDocumentVerify *-- d15
+
+readDocumentVerify o-- factory2
+
+factory2 *-- cpArial16_2
+factory2 *-- cpArial14_2
+factory2 *-- cpVerdanaBlue18_2
+factory2 *-- cpVerdanaRed12_2
+factory2 *-- cpCalibriBlue99
+
+d0 *-- cpCalibriBlue99
+d5 *-- cpCalibriBlue99
+
+d1 *-- cpArial14_2
+d2 *-- cpArial14_2
+d3 *-- cpArial14_2
+d4 *-- cpArial14_2
+d6 *-- cpArial14_2
+d7 *-- cpArial14_2
+d8 *-- cpArial14_2
+d9 *-- cpArial14_2
+
+d10 *-- cpVerdanaBlue18_2
+d11 *-- cpVerdanaBlue18_2
+d12 *-- cpVerdanaBlue18_2
+
+d13 *-- cpVerdanaRed12_2
+d14 *-- cpVerdanaRed12_2
+d15 *-- cpVerdanaRed12_2
+
+@enduml

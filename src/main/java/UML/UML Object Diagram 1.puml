@@ -1,0 +1,71 @@
+@startuml
+
+object doc1 as "doc1:Document"
+object factory1 as "factory1:CharacterPropertiesFactory"
+object cpArial16 as "cpArial16:CharacterProperties\nfont=Arial\ncolor=Black\nsize=16"
+object cpArial14 as "cpArial14:CharacterProperties\nfont=Arial\ncolor=Black\nsize=14"
+object cpVerdanaBlue18 as "cpVerdanaBlue18:CharacterProperties\nfont=Verdana\ncolor=Blue\nsize=18"
+object cpVerdanaRed12 as "cpVerdanaRed12:CharacterProperties\nfont=Verdana\ncolor=Red\nsize=12"
+
+object c0 as "c0:Character\ncharacter='H'"
+object c1 as "c1:Character\ncharacter='e'"
+object c2 as "c2:Character\ncharacter='l'"
+object c3 as "c3:Character\ncharacter='l'"
+object c4 as "c4:Character\ncharacter='o'"
+object c5 as "c5:Character\ncharacter='W'"
+object c6 as "c6:Character\ncharacter='o'"
+object c7 as "c7:Character\ncharacter='r'"
+object c8 as "c8:Character\ncharacter='l'"
+object c9 as "c9:Character\ncharacter='d'"
+object c10 as "c10:Character\ncharacter='C'"
+object c11 as "c11:Character\ncharacter='S'"
+object c12 as "c12:Character\ncharacter='5'"
+object c13 as "c13:Character\ncharacter='8'"
+object c14 as "c14:Character\ncharacter='0'"
+object c15 as "c15:Character\ncharacter='0'"
+
+doc1 *-- c0
+doc1 *-- c1
+doc1 *-- c2
+doc1 *-- c3
+doc1 *-- c4
+doc1 *-- c5
+doc1 *-- c6
+doc1 *-- c7
+doc1 *-- c8
+doc1 *-- c9
+doc1 *-- c10
+doc1 *-- c11
+doc1 *-- c12
+doc1 *-- c13
+doc1 *-- c14
+doc1 *-- c15
+
+doc1 o-- factory1
+
+factory1 *-- cpArial16
+factory1 *-- cpArial14
+factory1 *-- cpVerdanaBlue18
+factory1 *-- cpVerdanaRed12
+
+c0 *-- cpArial16
+c5 *-- cpArial16
+
+c1 *-- cpArial14
+c2 *-- cpArial14
+c3 *-- cpArial14
+c4 *-- cpArial14
+c6 *-- cpArial14
+c7 *-- cpArial14
+c8 *-- cpArial14
+c9 *-- cpArial14
+
+c10 *-- cpVerdanaBlue18
+c11 *-- cpVerdanaBlue18
+c12 *-- cpVerdanaBlue18
+
+c13 *-- cpVerdanaRed12
+c14 *-- cpVerdanaRed12
+c15 *-- cpVerdanaRed12
+
+@enduml
